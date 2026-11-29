@@ -1,6 +1,6 @@
 {
  "resume_sha256": "a1d9174f014332708c2d8c78733cfc8139b7fc555c78a4553913f23177192e2e",
- "updated": "2026-11-27",
+ "updated": "2026-11-29",
  "jobs": {
   "jobspipe:/job/Bangalore-India/ADVANCED-PRODUCT-SYSTEMS-ENGINEER---ADAS---AUTOMOTIVE-SYSTEMS_J000700811": {
    "label": "Low Match",
@@ -12732,6 +12732,63 @@
     "quality_score": 0
    }
   },
+  "jobspipe:4494240464": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTUuPRu23JjPvNi8KQ'}",
+   "composite": "zf-group|senior-solution-architect|hyderabad-telangana-india",
+   "first_seen": "2026-11-29",
+   "last_scored": "2026-11-29",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTUuPRu23JjPvNi8KQ'}",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
+   }
+  },
+  "jobspipe:4494246611": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTUWaKuiBd7SaKsHnq'}",
+   "composite": "exredesign|sap-successfactors-solution-architect|bengaluru-karnataka-india",
+   "first_seen": "2026-11-29",
+   "last_scored": "2026-11-29",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTUWaKuiBd7SaKsHnq'}",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
+   }
+  },
+  "jobspipe:4494252041": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTSx4eCYStSNeiyLgS'}",
+   "composite": "ishvara-tech-consulting-pvt-ltd|technical-lead-full-stack-and-ai-engineering|bhubaneswar-odisha-india",
+   "first_seen": "2026-11-29",
+   "last_scored": "2026-11-29",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTSx4eCYStSNeiyLgS'}",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
+   }
+  },
   "jobspipe:4494392795": {
    "label": "Low Match",
    "score": 0,
@@ -13055,6 +13112,25 @@
     "quality_score": 0
    }
   },
+  "jobspipe:4495069959": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTX95odReatpczX1d7'}",
+   "composite": "viraaj-hr-solutions-private-limited|solution-architect|chennai-tamil-nadu-india",
+   "first_seen": "2026-11-29",
+   "last_scored": "2026-11-29",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTX95odReatpczX1d7'}",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
+   }
+  },
   "jobspipe:4495074560": {
    "label": "Low Match",
    "score": 0,
@@ -13112,6 +13188,101 @@
     "quality_score": 0
    }
   },
+  "jobspipe:4495350954": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTVGU1pLaQB4EWNnGA'}",
+   "composite": "exotel|forward-deployed-engineer|bengaluru-karnataka-india",
+   "first_seen": "2026-11-29",
+   "last_scored": "2026-11-29",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTVGU1pLaQB4EWNnGA'}",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
+   }
+  },
+  "jobspipe:4495367587": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTVe3FYJ7w1Cj83tDo'}",
+   "composite": "aara-tech-private-limited|senior-solution-architect|chennai-tamil-nadu-india",
+   "first_seen": "2026-11-29",
+   "last_scored": "2026-11-29",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTVe3FYJ7w1Cj83tDo'}",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
+   }
+  },
+  "jobspipe:4495381813": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTSCfjGSRALmLQ8Vna'}",
+   "composite": "isovia-inc|senior-full-stack-software-engineer-technical-lead|patiala-punjab-india",
+   "first_seen": "2026-11-29",
+   "last_scored": "2026-11-29",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTSCfjGSRALmLQ8Vna'}",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
+   }
+  },
+  "jobspipe:4495383955": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTQ8A3SuAW97E1LvFg'}",
+   "composite": "techdome|technical-product-manager|hyderabad-telangana-india",
+   "first_seen": "2026-11-29",
+   "last_scored": "2026-11-29",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTQ8A3SuAW97E1LvFg'}",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
+   }
+  },
+  "jobspipe:4495386204": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTTjSopiS2MYvrFkQ6'}",
+   "composite": "attoforce|solutions-architect|hyderabad-telangana-india",
+   "first_seen": "2026-11-29",
+   "last_scored": "2026-11-29",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTTjSopiS2MYvrFkQ6'}",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
+   }
+  },
   "jobspipe:4495570942": {
    "label": "Low Match",
    "score": 0,
@@ -13142,6 +13313,82 @@
    "match": {
     "label": "Low Match",
     "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChT9pJVNiYEjLes7GW45J'}",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
+   }
+  },
+  "jobspipe:4496016712": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTTLd4nM1RHS9Xo9gZ'}",
+   "composite": "atyeti-inc|java-technical-lead|pune-district-maharashtra-india",
+   "first_seen": "2026-11-29",
+   "last_scored": "2026-11-29",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTTLd4nM1RHS9Xo9gZ'}",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
+   }
+  },
+  "jobspipe:4496051474": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTRqbVtoryBBnxZVof'}",
+   "composite": "cisco|senior-solutions-engineer|delhi-india",
+   "first_seen": "2026-11-29",
+   "last_scored": "2026-11-29",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTRqbVtoryBBnxZVof'}",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
+   }
+  },
+  "jobspipe:4496057691": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTQagSkcncoSU9Bddy'}",
+   "composite": "flexiple|net-technical-architect-technical-lead-azure-react|india",
+   "first_seen": "2026-11-29",
+   "last_scored": "2026-11-29",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTQagSkcncoSU9Bddy'}",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
+   }
+  },
+  "jobspipe:4496059137": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTU8kjrZG5BoNaie4P'}",
+   "composite": "cisco|senior-leader-solutions-engineer-security|bengaluru-karnataka-india",
+   "first_seen": "2026-11-29",
+   "last_scored": "2026-11-29",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTU8kjrZG5BoNaie4P'}",
     "relevance": "",
     "technical_fit": "",
     "seniority_alignment": "",
@@ -13959,6 +14206,44 @@
    "match": {
     "label": "Low Match",
     "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChPNRA8wNdzJLK4iV52eY'}",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
+   }
+  },
+  "jobspipe:744000163970139": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTWmkgYFvLRCBukVvg'}",
+   "composite": "western-digital|principal-engineer-manufacturing-technologies-software-development-engineering|bengaluru-ka-india",
+   "first_seen": "2026-11-29",
+   "last_scored": "2026-11-29",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTWmkgYFvLRCBukVvg'}",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
+   }
+  },
+  "jobspipe:744000163989388": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTWNgvz5jSKhRVJbmc'}",
+   "composite": "bosch-group|senior-design-engineer|bangalore-india",
+   "first_seen": "2026-11-29",
+   "last_scored": "2026-11-29",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTWNgvz5jSKhRVJbmc'}",
     "relevance": "",
     "technical_fit": "",
     "seniority_alignment": "",
@@ -14917,6 +15202,25 @@
     "quality_score": 0
    }
   },
+  "jobspipe:c5d21958f1bcefd1": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTQzzMzvBym1c4iRvv'}",
+   "composite": "cisco|senior-leader-solutions-engineer-security|karnataka",
+   "first_seen": "2026-11-29",
+   "last_scored": "2026-11-29",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTQzzMzvBym1c4iRvv'}",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
+   }
+  },
   "jobspipe:c7711fe7f32cfcfb": {
    "label": "Good Match",
    "score": 82,
@@ -15010,6 +15314,44 @@
     "overall_quality": "High",
     "company_assessment": "Cummins Inc.: Large industrial/powertrain corporation, mature enterprise, likely complex legacy systems. Seeking architecture standardization and AI/analytics c",
     "quality_score": 76
+   }
+  },
+  "jobspipe:cisco:/job/Bangalore-India/Senior-Leader--Solutions-Engineer---Security--Bangalore--India--_2030165-1": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTSaV6r3RqSk79XoJe'}",
+   "composite": "cisco-commerce-india-private-limited|senior-leader-solutions-engineer-security|bangalore-india",
+   "first_seen": "2026-11-29",
+   "last_scored": "2026-11-29",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTSaV6r3RqSk79XoJe'}",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
+   }
+  },
+  "jobspipe:cisco:/job/Gurgaon-India/Senior-Solutions-Engineer--Data-Centre-----Delhi-Mumbai-_2029958": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTW1MvFCBwi49bodVR'}",
+   "composite": "cisco-commerce-india-private-limited|senior-solutions-engineer|gurgaon-india",
+   "first_seen": "2026-11-29",
+   "last_scored": "2026-11-29",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTW1MvFCBwi49bodVR'}",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
    }
   },
   "jobspipe:d8c4529f-6bf6-47b2-b2e9-fd40f57c1581": {
@@ -15181,6 +15523,25 @@
     "overall_quality": "High",
     "company_assessment": "ICF is a large consulting/tech services firm. Role targets enterprise AI solutions, Token Allocation System. Candidate's enterprise delivery and GenAI architect",
     "quality_score": 78
+   }
+  },
+  "jobspipe:e84100c40948bfcb": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTRTGd1EsXFdzonwCp'}",
+   "composite": "cisco|senior-solutions-engineer|gurugram-haryana",
+   "first_seen": "2026-11-29",
+   "last_scored": "2026-11-29",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChWrTRTGd1EsXFdzonwCp'}",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
    }
   },
   "jobspipe:eb2db7c92e306381": {
