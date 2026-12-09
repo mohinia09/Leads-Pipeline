@@ -1,6 +1,6 @@
 {
  "resume_sha256": "a1d9174f014332708c2d8c78733cfc8139b7fc555c78a4553913f23177192e2e",
- "updated": "2026-12-07",
+ "updated": "2026-12-09",
  "jobs": {
   "jobspipe:/job/Bangalore-India/ADVANCED-PRODUCT-SYSTEMS-ENGINEER---ADAS---AUTOMOTIVE-SYSTEMS_J000700811": {
    "label": "Low Match",
@@ -393,6 +393,25 @@
    "match": {
     "label": "Low Match",
     "reason": "AI assess failed: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'API key is invalid.'}, 'request_id': None}",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
+   }
+  },
+  "jobspipe:26c4311db9a8be4b": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chr6vqU7CfmsooBcn5zUm, path: /v1/messages, type: authentication_error)",
+   "composite": "the-agency-fund|senior-forward-deployed-engineer|india",
+   "first_seen": "2026-12-09",
+   "last_scored": "2026-12-09",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chr6vqU7CfmsooBcn5zUm, path: /v1/messages, type: authentication_error)",
     "relevance": "",
     "technical_fit": "",
     "seniority_alignment": "",
@@ -11402,6 +11421,25 @@
     "quality_score": 0
    }
   },
+  "jobspipe:4489447097": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chr6vuA6nozZvfYTFaLQE, path: /v1/messages, type: authentication_error)",
+   "composite": "veltris|senior-technical-lead|bengaluru-karnataka-india",
+   "first_seen": "2026-12-09",
+   "last_scored": "2026-12-09",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chr6vuA6nozZvfYTFaLQE, path: /v1/messages, type: authentication_error)",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
+   }
+  },
   "jobspipe:4489694767": {
    "label": "Low Match",
    "score": 0,
@@ -14119,6 +14157,25 @@
     "quality_score": 0
    }
   },
+  "jobspipe:4497409346": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chr6vrdoiQztnMNPVccwc, path: /v1/messages, type: authentication_error)",
+   "composite": "brihati-global-edge-solutions|ai-architect-developer|greater-bengaluru-area",
+   "first_seen": "2026-12-09",
+   "last_scored": "2026-12-09",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chr6vrdoiQztnMNPVccwc, path: /v1/messages, type: authentication_error)",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
+   }
+  },
   "jobspipe:4497529655": {
    "label": "Low Match",
    "score": 0,
@@ -14263,6 +14320,63 @@
    "match": {
     "label": "Low Match",
     "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chfor2xkfw4o5s42oveYD, path: /v1/messages, type: authentication_error)",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
+   }
+  },
+  "jobspipe:4497923610": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chr6vsLU8cPCE2WC9imib, path: /v1/messages, type: authentication_error)",
+   "composite": "client|sap-sd-solution-architect|pune-city-maharashtra-india",
+   "first_seen": "2026-12-09",
+   "last_scored": "2026-12-09",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chr6vsLU8cPCE2WC9imib, path: /v1/messages, type: authentication_error)",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
+   }
+  },
+  "jobspipe:4497935060": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chr6vtTBmmz2UTUcMoF7p, path: /v1/messages, type: authentication_error)",
+   "composite": "codevyasa|forward-deployed-engineer|india",
+   "first_seen": "2026-12-09",
+   "last_scored": "2026-12-09",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chr6vtTBmmz2UTUcMoF7p, path: /v1/messages, type: authentication_error)",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
+   }
+  },
+  "jobspipe:4497949027": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chr6vrHi2jzwCiBp6tneW, path: /v1/messages, type: authentication_error)",
+   "composite": "orvera-ai|forward-deployed-engineer|pune-city-maharashtra-india",
+   "first_seen": "2026-12-09",
+   "last_scored": "2026-12-09",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chr6vrHi2jzwCiBp6tneW, path: /v1/messages, type: authentication_error)",
     "relevance": "",
     "technical_fit": "",
     "seniority_alignment": "",
@@ -14624,6 +14738,158 @@
    "match": {
     "label": "Low Match",
     "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chn5EA4X5yws571oCHzua, path: /v1/messages, type: authentication_error)",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
+   }
+  },
+  "jobspipe:4499300350": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chr6vt6rtRTA1PJbv3Qi5, path: /v1/messages, type: authentication_error)",
+   "composite": "viseo-asia|murex-solution-architect|chennai-tamil-nadu-india",
+   "first_seen": "2026-12-09",
+   "last_scored": "2026-12-09",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chr6vt6rtRTA1PJbv3Qi5, path: /v1/messages, type: authentication_error)",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
+   }
+  },
+  "jobspipe:4499300565": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chr6vton4i3GYkcNnjtm6, path: /v1/messages, type: authentication_error)",
+   "composite": "antier|ai-solution-architect|mohali-district-india",
+   "first_seen": "2026-12-09",
+   "last_scored": "2026-12-09",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chr6vton4i3GYkcNnjtm6, path: /v1/messages, type: authentication_error)",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
+   }
+  },
+  "jobspipe:4499327180": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chr6vqsujFPnKbA3Aqvw8, path: /v1/messages, type: authentication_error)",
+   "composite": "ashnik|senior-forward-deployed-engineer|mumbai-maharashtra-india",
+   "first_seen": "2026-12-09",
+   "last_scored": "2026-12-09",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chr6vqsujFPnKbA3Aqvw8, path: /v1/messages, type: authentication_error)",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
+   }
+  },
+  "jobspipe:4499335292": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chr6vuXgVYhPUWvy6VWJw, path: /v1/messages, type: authentication_error)",
+   "composite": "mobileum|technical-lead-quality-assurance|bengaluru-karnataka-india",
+   "first_seen": "2026-12-09",
+   "last_scored": "2026-12-09",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chr6vuXgVYhPUWvy6VWJw, path: /v1/messages, type: authentication_error)",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
+   }
+  },
+  "jobspipe:4499833715": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chr6vvKZMAX9xNbo8UGwA, path: /v1/messages, type: authentication_error)",
+   "composite": "career-zoom-pte-ltd|principal-engineer|bangalore-urban-karnataka-india",
+   "first_seen": "2026-12-09",
+   "last_scored": "2026-12-09",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chr6vvKZMAX9xNbo8UGwA, path: /v1/messages, type: authentication_error)",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
+   }
+  },
+  "jobspipe:4500228922": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chr6vuvjactK3wwB9TRr8, path: /v1/messages, type: authentication_error)",
+   "composite": "kissht|tech-lead|mumbai-maharashtra-india",
+   "first_seen": "2026-12-09",
+   "last_scored": "2026-12-09",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chr6vuvjactK3wwB9TRr8, path: /v1/messages, type: authentication_error)",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
+   }
+  },
+  "jobspipe:4500233876": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chr6vrzdefh8xgK941vqA, path: /v1/messages, type: authentication_error)",
+   "composite": "thinkbridge|ai-technical-lead|pune-district-maharashtra-india",
+   "first_seen": "2026-12-09",
+   "last_scored": "2026-12-09",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chr6vrzdefh8xgK941vqA, path: /v1/messages, type: authentication_error)",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
+   }
+  },
+  "jobspipe:4500241157": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chr6vsk2gpKx7w7LZNJGp, path: /v1/messages, type: authentication_error)",
+   "composite": "nestl-nespresso-sa|solution-architect|bengaluru-karnataka-india",
+   "first_seen": "2026-12-09",
+   "last_scored": "2026-12-09",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chr6vsk2gpKx7w7LZNJGp, path: /v1/messages, type: authentication_error)",
     "relevance": "",
     "technical_fit": "",
     "seniority_alignment": "",
@@ -15506,6 +15772,44 @@
     "quality_score": 0
    }
   },
+  "jobspipe:744000165928994": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chr6vw6CE7gnRvq9LFQt9, path: /v1/messages, type: authentication_error)",
+   "composite": "fusion-consulting|datasphere-developer-technical-lead|hyderabad-ts-india",
+   "first_seen": "2026-12-09",
+   "last_scored": "2026-12-09",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chr6vw6CE7gnRvq9LFQt9, path: /v1/messages, type: authentication_error)",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
+   }
+  },
+  "jobspipe:744000165930383": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chr6vvj7RHwv4RKR5ZjEB, path: /v1/messages, type: authentication_error)",
+   "composite": "western-digital|data-platform-technical-leader|bengaluru-ka-india",
+   "first_seen": "2026-12-09",
+   "last_scored": "2026-12-09",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chr6vvj7RHwv4RKR5ZjEB, path: /v1/messages, type: authentication_error)",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
+   }
+  },
   "jobspipe:745681bd328d5e8d": {
    "label": "Good Match",
    "score": 78,
@@ -15884,6 +16188,25 @@
     "overall_quality": "Medium",
     "company_assessment": "Curriculum Associates: large EdTech (2,500+ employees, 50+ yrs), K-8 learning platform (i-Ready serves ~1/3 US K-8). Mature, regulated, complex ecosystem.",
     "quality_score": 58
+   }
+  },
+  "jobspipe:82c0db09e11fb8bd": {
+   "label": "Low Match",
+   "score": 0,
+   "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chr6vpzaVcb1yJfzzXZVZ, path: /v1/messages, type: authentication_error)",
+   "composite": "green-dream-earth|senior-sap-s-4hana-finance-solution-architect|hyderabad-telangana",
+   "first_seen": "2026-12-09",
+   "last_scored": "2026-12-09",
+   "written": false,
+   "match": {
+    "label": "Low Match",
+    "reason": "AI assess failed: 401 invalid x-api-key (request_id: req_011Chr6vpzaVcb1yJfzzXZVZ, path: /v1/messages, type: authentication_error)",
+    "relevance": "",
+    "technical_fit": "",
+    "seniority_alignment": "",
+    "overall_quality": "",
+    "company_assessment": "",
+    "quality_score": 0
    }
   },
   "jobspipe:846d541517cc90d3": {
